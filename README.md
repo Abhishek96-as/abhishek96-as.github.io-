@@ -45,4 +45,4 @@ python -m http.server 8000
 ## Deploy for Free (GitHub Pages)
 1. Push this folder to a GitHub repository (e.g., `portfolio`).
 2. Go to **Settings → Pages → Build and deployment → Deploy from branch (`main` / root)**.
-3. Your live site will be ready at `https://abhishek96-as.github.io/portfolio/`.
+3. Your live site will be ready at `https://abhishek96-as.github.io/abhishek96-as.github.io-/`.

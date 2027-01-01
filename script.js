@@ -86,6 +86,33 @@ const FEATURED_CERTS = [
     img: 'assets/certs/ub-blockchain-specialization.png',
     verify: 'https://coursera.org/verify/specialization/B7NCLU0PKOEX',
   },
+  {
+    issuer: 'HKUST · Coursera',
+    title: 'Software Engineering Specialization',
+    type: '3-Course Specialization',
+    date: '04 Aug 2025',
+    code: 'AXBS3ZDI6ZS7',
+    img: 'assets/certs/hkust-software-engineering-specialization.png',
+    verify: 'https://coursera.org/verify/specialization/AXBS3ZDI6ZS7',
+  },
+  {
+    issuer: 'HKUST · Coursera',
+    title: 'Software Design & Project Management',
+    type: 'Verified Certificate',
+    date: '04 Aug 2025',
+    code: 'DPX51HWPMM03',
+    img: 'assets/certs/hkust-software-design-pm.png',
+    verify: 'https://coursera.org/verify/DPX51HWPMM03',
+  },
+  {
+    issuer: 'Google · Coursera',
+    title: 'Play It Safe: Manage Security Risks',
+    type: 'Verified Certificate',
+    date: '04 Aug 2025',
+    code: 'D8IVE8L27YHF',
+    img: 'assets/certs/google-play-it-safe.png',
+    verify: 'https://coursera.org/verify/D8IVE8L27YHF',
+  },
 ];
 
 const ARCHIVE_CERTS = [
@@ -107,22 +134,26 @@ const ARCHIVE_CERTS = [
   { title: 'System Integration, UI & Performance Testing', issuer: 'Edureka · Coursera', date: 'Oct 2026', cat: 'qa' },
   { title: 'Debugging & Testing for Software Delivery', issuer: 'Edureka · Coursera', date: 'Oct 2026', cat: 'qa' },
   { title: 'STLC Fundamentals', issuer: 'Edureka · Coursera', date: 'Oct 2026', cat: 'qa' },
-  // Web & Software Engg (5)
+  // Web & Software Engg (8)
+  { title: 'Software Engineering Specialization', issuer: 'HKUST · Coursera', date: 'Aug 2025', cat: 'web' },
+  { title: 'Software Engineering: Software Design & Project Management', issuer: 'HKUST · Coursera', date: 'Aug 2025', cat: 'web' },
+  { title: 'Software Engineering: Implementation & Testing', issuer: 'HKUST · Coursera', date: 'Aug 2025', cat: 'web' },
+  { title: 'Software Engineering: Modeling with UML', issuer: 'HKUST · Coursera', date: 'Jun 2025', cat: 'web' },
   { title: 'Django Web Framework', issuer: 'Meta · Coursera', date: 'Mar 2025', cat: 'web' },
   { title: 'Full-Stack Django — Managing Migrations', issuer: 'Coursera Project Network', date: 'Mar 2025', cat: 'web' },
   { title: 'Solutions Architecture Job Simulation', issuer: 'AWS · Forage', date: 'Jun 2025', cat: 'web' },
   { title: 'Software Engineering Job Simulation', issuer: 'Forage', date: 'Jun 2025', cat: 'web' },
-  { title: 'Software Engineering: Modeling with UML', issuer: 'HKUST · Coursera', date: 'Jun 2025', cat: 'web' },
   // Agile (3)
   { title: 'Agile Project Management', issuer: 'Google · Coursera', date: 'Jun 2025', cat: 'agile' },
   { title: 'Agile with Atlassian Jira', issuer: 'Atlassian · Coursera', date: 'Jul 2025', cat: 'agile' },
   { title: 'Personal Productivity & Time Management', issuer: 'Starweaver · Coursera', date: 'Nov 2024', cat: 'agile' },
-  // Blockchain & Security (8)
+  // Blockchain & Security (9)
   { title: 'Blockchain Specialization', issuer: 'Univ. at Buffalo · Coursera', date: 'Jul 2025', cat: 'security' },
   { title: 'Smart Contracts', issuer: 'Univ. at Buffalo · Coursera', date: 'Jul 2025', cat: 'security' },
   { title: 'Decentralized Applications (Dapps)', issuer: 'Univ. at Buffalo · Coursera', date: 'Jul 2025', cat: 'security' },
   { title: 'Blockchain Platforms', issuer: 'Univ. at Buffalo · Coursera', date: 'Jul 2025', cat: 'security' },
   { title: 'Blockchain Basics', issuer: 'Univ. at Buffalo · Coursera', date: 'Jul 2025', cat: 'security' },
+  { title: 'Play It Safe: Manage Security Risks', issuer: 'Google · Coursera', date: 'Aug 2025', cat: 'security' },
   { title: 'Foundations of Cybersecurity', issuer: 'Google · Coursera', date: 'Mar 2025', cat: 'security' },
   { title: 'Cybersecurity Policy Foundations', issuer: 'Infosec · Coursera', date: 'Oct 2024', cat: 'security' },
   { title: 'Operating System Foundations', issuer: 'Infosec · Coursera', date: 'Oct 2024', cat: 'security' },

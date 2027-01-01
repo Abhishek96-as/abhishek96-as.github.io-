@@ -6,7 +6,7 @@ Responsive, dark-first developer portfolio built with semantic **HTML5**, modern
 - **Spotlight Hero** with formal studio portrait, floating Red Hat OpenStack badge, live stats, and quick social links.
 - **View & Download Resume (PDF)** directly from `assets/Abhishek_Somwanshi_Resume.pdf`.
 - **Important Certificates Wall** displaying **real HD certificate scans** (Red Hat, Nasscom, Edureka, IBM, Meta, AWS Forage, Google, University at Buffalo) with a fullscreen **Lightbox Viewer** (keyboard `←` / `→` / `Esc`) and real Coursera verification links.
-- **Complete 31-Credential Archive** (30 certificates + 1 Red Hat badge) with category filter tabs.
+- **Complete 35-Credential Archive** (34 certificates + 1 Red Hat badge) with category filter tabs.
 - **Projects Showcase** covering 5 projects with category filters and visual UI preview mockups.
 - **Dark / Light Theme Toggle** persisted in `localStorage`.
 - **Social Media & Contact Hub** linking GitHub, LinkedIn, Instagram, Snapchat, Email (with Copy button), WhatsApp/Call, and a validated quick-message form.
@@ -30,7 +30,10 @@ portfolio-website/
         ├── meta-django.png
         ├── aws-solutions-architecture.png
         ├── google-agile.png
-        └── ub-blockchain-specialization.png
+        ├── ub-blockchain-specialization.png
+        ├── hkust-software-engineering-specialization.png
+        ├── hkust-software-design-pm.png
+        └── google-play-it-safe.png
 ```
 
 ## Run Locally
